@@ -4,7 +4,9 @@ https://code.visualstudio.com/
 
 ## 2. Extensions
 
-https://marketplace.visualstudio.com/VSCode
+[Market Place](https://marketplace.visualstudio.com/VSCode)
+
+[Extension 101](https://code.visualstudio.com/docs/editor/extension-gallery)
 
 ### 2.1 Featured extensions
 
