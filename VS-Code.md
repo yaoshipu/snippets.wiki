@@ -22,7 +22,9 @@ You can follow [instructions in tools section](https://marketplace.visualstudio.
 
 OR you can install binaries from using commands below:
 
-`bash <(curl -s https://raw.githubusercontent.com/yaoshipu/snippets/master/scripts/install-go-tools.sh)`
+```
+bash <(curl -s https://raw.githubusercontent.com/yaoshipu/snippets/master/scripts/install-go-tools.sh)
+```
 
 #### 2.2.2 Set GOPATH
 
