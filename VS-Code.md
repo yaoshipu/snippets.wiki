@@ -28,7 +28,9 @@ bash <(curl -s https://raw.githubusercontent.com/yaoshipu/snippets/master/script
 
 #### 2.2.2 Set GOPATH
 
-Create `.vscode/settings.json` file under your project folder, for example:
+You can create you own workspace setting to save GOPATH
+
+How? **Code -> Preferences -> Workspace Settings**
 
 ```
 // Place your settings in this file to overwrite default and user settings.
